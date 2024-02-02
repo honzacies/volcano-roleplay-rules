@@ -1,6 +1,6 @@
 import React from "react"
-import {SectionContentList, SectionImage, SectionTitle, SectionUnderTitle} from "@/app/components/Section";
-import {Info, Restricted, Warning} from "@/app/components/Rules";
+import {SectionContentList, SectionImage, SectionTitle, SectionUnderTitle} from "./Section";
+import {Info, Restricted, Warning} from "./Rules";
 export class ZakladniPojmy extends React.Component {
     render() {
         return (
