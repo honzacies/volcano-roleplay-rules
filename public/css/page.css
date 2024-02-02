@@ -32,10 +32,20 @@ body {
     pointer-events: none;
 }
 
+.Ygsm3 {
+    width: 50px;
+    height: 50px;
+}
+
 .eATVC h1 {
     font-size: 26px;
     font-weight: 800;
-    color: #afafaf
+    height: fit-content;
+    color: #afafaf;
+    top: 50%;
+    left: 50px;
+    position: absolute;
+    transform: translate(0, -50%);
 }
 
 .GLHBR {
@@ -77,6 +87,7 @@ body {
     width: 90%;
     color: #afafaf;
     pointer-events: none;
+    font-weight: 600;
 }
 
 .hirX9:hover {
