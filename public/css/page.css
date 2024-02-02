@@ -1,0 +1,342 @@
+body {
+    background: black;
+    color: white;
+    user-select: none;
+    -webkit-user-drag: none;
+    -webkit-user-select: none;
+    -webkit-user-modify: unset;
+}
+
+.kX8B2 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5em;
+    border-bottom: 1px solid #1e1e1e;
+}
+
+.eATVC {
+    position: relative;
+    top: 50%;
+    transform: translate(0, -50%);
+    left: 1.5em;
+}
+
+.eATVC a {
+    display: flex;
+}
+
+.i2r6l {
+    padding-right: 10px;
+    pointer-events: none;
+}
+
+.eATVC h1 {
+    font-size: 26px;
+    font-weight: 800;
+    color: #afafaf
+}
+
+.GLHBR {
+    position: fixed;
+    top: 5em;
+    left: 0;
+    width: 20em;
+    bottom: 0;
+    border-right: 1px solid #1e1e1e;
+}
+
+.r3E4d {
+    padding: 20px 5px 0 40px;
+}
+
+.EfGhA {
+    background: rgb(0 135 255 / 20%)
+}
+
+.EfGhA h1 {
+    color: rgb(70, 145, 222);
+}
+
+.hirX9:first-child {
+    margin-top: 0;
+}
+
+.hirX9 {
+    margin-top: 5px;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+.hirX9 a {
+    display: flex;
+}
+
+.MftH7 {
+    width: 90%;
+    color: #afafaf;
+    pointer-events: none;
+}
+
+.hirX9:hover {
+    cursor: pointer;
+    background: #1e1e1e;
+}
+
+.yYF1z {
+    position: fixed;
+    left: 20em;
+    right: 0;
+    top: 5em;
+    bottom: 0;
+    overflow-y: scroll;
+}
+
+::-webkit-scrollbar {
+    background: black;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1e1e1e;
+}
+
+.d7hOt {
+    height: 15em;
+}
+
+.d7hOt img {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.qpCNl {
+    padding: 20px 0 40px 0;
+    display: flex;
+    font-size: 2.5em;
+    font-weight: 800;
+    color: #afafaf;
+}
+
+.u4SB5 {
+    font-size: .8em;
+    margin-top: auto;
+}
+
+.SqK9h {
+    width: 70%;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+.B8737 {
+    padding: 0 40px 20px;
+}
+
+.PAgiz {
+    background: #1e1e1e;
+    border-radius: 4px;
+    padding: 15px;
+    border-left: 4px solid #307f98;
+    width: 70%;
+    margin-left: 40px;
+}
+
+.i7YXg {
+    background: #1e1e1e;
+    border-radius: 4px;
+    padding: 15px;
+    border-left: 4px solid #983030;
+    width: 70%;
+    margin-left: 40px;
+}
+
+.jPXtS {
+    background: #1e1e1e;
+    border-radius: 4px;
+    padding: 15px;
+    border-left: 4px solid #c26304;
+    width: 70%;
+    margin-left: 40px;
+}
+
+.cCXtM {
+    display: flex;
+}
+
+li {
+    font-style: italic;
+    margin-left: 50px;
+}
+
+.ThxF4 {
+    list-style: disc;
+}
+
+.Ncm6Q li {
+    margin-left: 40px !important;
+    line-height: 2;
+}
+
+.PAgiz svg {
+    width: 22px;
+    height: 22px;
+    padding-top: 4px;
+}
+
+.PAgiz p {
+    margin-left: 10px;
+    width: 90%;
+}
+
+.i7YXg svg {
+    width: 22px;
+    height: 22px;
+    padding-top: 4px;
+}
+
+.i7YXg p {
+    margin-left: 10px;
+    width: 90%;
+}
+
+.jPXtS svg {
+    width: 22px;
+    height: 22px;
+    padding-top: 4px;
+}
+
+.jPXtS p {
+    margin-left: 10px;
+    width: 90%;
+}
+
+.B8737 h2 {
+    font-size: 1.5em;
+    font-weight: 800;
+    color: #afafaf;
+}
+
+.sGpzh {
+    color: #afafaf;
+}
+
+.sGpzh:hover {
+    cursor: pointer;
+    color: rgb(70, 145, 222);
+}
+
+.sGpzh p {
+    pointer-events: none;
+    line-height: 1.8
+}
+
+.ylabg {
+    position: fixed;
+    bottom: 10px;
+    right: 20px;
+    color: white;
+    padding: 20px 20px 20px 0;
+    max-height: 65%;
+    overflow-y: scroll;
+}
+
+.M2AQs {
+    fill: #307f98;
+}
+
+.F5Bxd {
+    fill: #983030;
+}
+
+.L5dNK {
+    fill: #c26304
+}
+
+.ylabg h1 {
+    font-weight: 800;
+    color: #afafaf;
+}
+
+.rAvh3 {
+    display: none;
+}
+
+.rAvh3 svg {
+    height: 22px;
+    width: 22px;
+}
+
+@media (max-width:1450px) {
+    .ylabg {
+        display: none;
+    }
+}
+
+@media (max-width:700px) {
+    .GLHBR {
+        display: none;
+        z-index: 1;
+        background: black;
+    }
+
+    .FbD5s {
+        display: block !important;
+    }
+
+    .yYF1z {
+        left: 0;
+    }
+
+    .PAgiz {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .i7YXg {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .jPXtS {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .SqK9h {
+        width: 100%;
+        padding-left: 20px;
+    }
+
+    .B8737 {
+        padding: 0 0 20px;
+    }
+
+    .rAvh3 {
+        display: block !important;
+        width: 35px;
+    }
+
+    .rAvh3 svg {
+        position: relative;
+        top: 50%;
+        transform: translate(0, -50%);
+    }
+
+    .rAvh3 svg:hover {
+        cursor: pointer;
+    }
+
+    .eATVC {
+        display: flex;
+    }
+}
+
+@media (max-width:930px) {
+    .u4SB5 {
+        margin-top: 0;
+    }
+}
