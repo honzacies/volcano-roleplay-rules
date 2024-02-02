@@ -1,8 +1,8 @@
 "use client"
 
-import {SidebarOption} from "@/app/components/Sidebar";
-import {VseobecnaPravidla} from "@/app/components/Content";
-import {MobileMenu} from "@/app/components/Mobile";
+import {SidebarOption} from "../components/Sidebar";
+import {VseobecnaPravidla} from "../components/Content";
+import {MobileMenu} from "../components/Mobile";
 
 export default function Home() {
     return (
