@@ -22,16 +22,11 @@ export class SidebarOption extends React.Component {
 
     render() {
         return (
-            <div>
-                <div className={this.state.selected ? "hirX9 EfGhA" : "hirX9"}>
-                    <a href={this.props.href} selected={this.state.selected} onClick={this.onclick}>
-                        <h1 className="i2r6l">{this.state.emoji}</h1>
-                        <h1 className="MftH7">{this.state.name}</h1>
-                    </a>
-                </div>
-                <div className="xd">
-
-                </div>
+            <div className={this.state.selected ? "hirX9 EfGhA" : "hirX9"}>
+                <a href={this.props.href} selected={this.state.selected} onClick={this.onclick}>
+                    <h1 className="i2r6l">{this.state.emoji}</h1>
+                    <h1 className="MftH7">{this.state.name}</h1>
+                </a>
             </div>
         )
     }

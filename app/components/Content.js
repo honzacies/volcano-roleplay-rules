@@ -1,6 +1,6 @@
 import React from "react"
-import {SectionContentList, SectionImage, SectionTitle, SectionUnderTitle} from "./Section";
-import {Info, Restricted, Warning} from "./Rules";
+import {SectionContentList, SectionImage, SectionTitle, SectionUnderTitle} from "@/app/components/Section";
+import {Info, Restricted, Warning} from "@/app/components/Rules";
 export class ZakladniPojmy extends React.Component {
     render() {
         return (
@@ -11,7 +11,7 @@ export class ZakladniPojmy extends React.Component {
                 <div className="SqK9h">
                     <div className="npMb0">
                         <div className="Wuzi0">
-                            <SectionTitle emoji="📘" name="ZÁKLADNÍ POJMY"/>
+                            <SectionTitle emoji="📘" name="ZÁKLADNÍ PRAVIDLA"/>
                             <div id="rp-roleplay">
                                 <SectionUnderTitle title="RP | ROLEPLAY"/>
                                 <Info info="Hraní za fiktivní postavu ve smyšleném herním světě."/>
@@ -23,6 +23,8 @@ export class ZakladniPojmy extends React.Component {
                             <div id="in-character">
                                 <SectionUnderTitle title="IC │ IN CHARACTER"/>
                                 <Info info="Jedná se o veškeré záležitosti, které se týkají věcí v herním světě."/>
+                                <br/>
+                                <Info info="Hráč v průběhu hry zůstává v roli své postavy a nepřenáší do hry své osobní názory, postoje nebo informace."/>
                                 <br/>
                                 <br/>
                             </div>

@@ -1,8 +1,8 @@
 "use client"
 
-import {SidebarOption} from "./components/Sidebar";
-import {ZakladniPojmy} from "./components/Content";
-import {MobileMenu} from "./components/Mobile";
+import {SidebarOption} from "@/app/components/Sidebar";
+import {ZakladniPojmy} from "@/app/components/Content";
+import {MobileMenu} from "@/app/components/Mobile";
 
 export default function ZakladniPojmyPage() {
   return (
@@ -11,14 +11,14 @@ export default function ZakladniPojmyPage() {
               <div className="eATVC">
                   <MobileMenu/>
                   <a href="/">
-                      <h1 className="i2r6l">📝</h1>
+                      <img src="./img/logo.png" alt="volcano logo" className="Ygsm3"/>
                       <h1>PRAVIDLA</h1>
                   </a>
               </div>
           </div>
           <div className="GLHBR">
               <div className="r3E4d">
-                  <SidebarOption emoji="📘" href="/zakladni-pojmy" name="ZÁKLADNÍ POJMY" selected={true}/>
+                  <SidebarOption emoji="📘" href="/zakladni-pojmy" name="ZÁKLADNÍ PRAVIDLA" selected={true}/>
                   <SidebarOption emoji="📕" href="/vseobecna-pravidla-portalu" name="VŠEOBECNÁ PRAVIDLA PORTÁLU"/>
               </div>
           </div>
