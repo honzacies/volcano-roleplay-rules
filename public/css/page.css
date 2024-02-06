@@ -344,6 +344,10 @@ li {
     .eATVC {
         display: flex;
     }
+
+    .eATVC h1 {
+        left: 85px;
+    }
 }
 
 @media (max-width:930px) {
