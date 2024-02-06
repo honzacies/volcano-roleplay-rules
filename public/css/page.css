@@ -348,6 +348,10 @@ li {
     .eATVC h1 {
         left: 85px;
     }
+
+    .d7hOt img {
+        height: auto;
+    }
 }
 
 @media (max-width:930px) {
