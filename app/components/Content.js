@@ -6,7 +6,7 @@ export class ZakladniPojmy extends React.Component {
         return (
             <div>
                 <SectionImage
-                    src="https://1246635211-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FTyWdRV9urfhbdduFnaQr%2Fuploads%2FMgAi17xiC7aJSbwlpiCd%2FZakladni_pojmy_edit.jpg?alt=media&token=b33cafb2-1ee7-4083-abf3-c4ed2098bf02"/>
+                    src="./img/zakladni_pravidla.png"/>
                 <br/>
                 <div className="SqK9h">
                     <div className="npMb0">
